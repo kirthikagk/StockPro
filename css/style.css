@@ -1,0 +1,273 @@
+/* GLOBAL RESET */
+* {
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f1f5f9;
+}
+
+/* ================= LOGIN ================= */
+/* LOGIN BODY */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* BIGGER LOGIN BOX */
+.login-container {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  padding: 45px;          /* increased padding */
+  border-radius: 18px;
+  text-align: center;
+  color: white;
+  width: 350px;           /* increased width */
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* INPUTS */
+.login-container input {
+  display: block;
+  width: 100%;
+  margin: 15px 0;         /* more spacing */
+  padding: 14px;          /* bigger input */
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+}
+
+/* BUTTON */
+.login-container button {
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* FIXED HOVER */
+.login-container button:hover {
+  transform: scale(1.05);
+}
+/* ================= LAYOUT ================= */
+.container {
+  display: flex;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(#0f172a, #1e293b);
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: #8b5cf6;
+}
+
+.sidebar li {
+  list-style: none;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateX(5px);
+}
+
+/* LOGOUT */
+.sidebar li:last-child:hover {
+  background: red;
+}
+
+/* ================= MAIN ================= */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* ================= INPUTS ================= */
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+/* ================= BUTTONS ================= */
+button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* ================= CARDS ================= */
+.cards {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ================= ALERT ================= */
+.alert {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #1e293b;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f1f5f9;
+}
+
+/* ================= BADGE ================= */
+.badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+}
+
+.green { background: #22c55e; }
+.orange { background: #f59e0b; }
+.red { background: #ef4444; }
+
+/* ================= ACTION BUTTONS ================= */
+.btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-right: 5px;
+}
+
+.edit {
+  background: #6366f1;
+  color: white;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
+
+/* ================= ADD PRODUCT ================= */
+.add-product {
+  margin-top: 15px;
+}
+
+.add-product input {
+  margin-right: 10px;
+}
+
+/* ================= SEARCH ================= */
+#productSearch {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#productSearch:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 5px rgba(99,102,241,0.5);
+}
+
+/* ================= FINAL CHART DESIGN ================= */
+.charts-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* CHART BOX */
+.chart-card {
+  width: 50%;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  height: 550px; /* 🔥 increased box height */
+}
+
+/* CHART SIZE */
+.chart-card canvas {
+  width: 100% !important;
+  height: 500px !important; /* 🔥 +3 inch approx */
+}
+
+/* REMOVE OLD CONFLICTS */
+.chart-row,
+.chart-box {
+  display: none !important;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .charts-row {
+    flex-direction: column;
+  }
+
+  .chart-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .chart-card canvas {
+    height: 300px !important;
+  }
+}

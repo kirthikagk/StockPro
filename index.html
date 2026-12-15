@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+
+<div class="login-container">
+  <h2>StockPro Login</h2>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  
+  <button onclick="login()">Login</button>
+</div>
+<!-- REPORT PAGE -->
+<div id="reportPage" style="display:none;">
+  <h2>Inventory Report</h2>
+
+  <button onclick="filterReport('all')">All</button>
+  <button onclick="filterReport('low')">Low</button>
+  <button onclick="filterReport('out')">Out</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Stock</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="reportTable"></tbody>
+  </table>
+</div>
+
+<!-- NOTIFICATION PAGE -->
+<div id="notificationPage" style="display:none;">
+  <h2>Notifications</h2>
+  <div id="notificationList"></div>
+</div>
+
+<!-- ANALYTICS PAGE -->
+<div id="analyticsPage" style="display:none;">
+  <h2>Analytics</h2>
+  <canvas id="lineChart"></canvas>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

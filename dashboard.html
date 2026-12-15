@@ -1,0 +1,83 @@
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>StockPro</h2>
+
+    <ul>
+      <li onclick="showDashboard()">📊 Dashboard</li>
+      <li onclick="showAddProduct()">➕ Add Product</li>
+      <li onclick="logout()">🚪 Logout</li>
+      
+      <link rel="stylesheet" href="css/style.css">
+    </ul>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    
+
+    <!-- DASHBOARD PAGE -->
+    <div id="dashboardPage">
+
+      <h2>Dashboard</h2>
+
+      <div class="cards">
+        <div class="card">Products: <span id="totalProducts"></span></div>
+        <div class="card">Stock: <span id="totalStock"></span></div>
+        <div class="card">Low: <span id="lowStock"></span></div>
+        <div class="card">Out: <span id="outStock"></span></div>
+      </div>
+
+      <div class="charts-row">
+  <div class="chart-card">
+    <canvas id="barChart"></canvas>
+  </div>
+  <div class="chart-card">
+    <canvas id="pieChart"></canvas>
+  </div>
+</div>
+      
+
+    </div>
+
+    <!-- ADD PRODUCT PAGE -->
+    <div id="productPage" style="display:none;">
+      
+
+      <h2>Add Product</h2>
+
+      <input type="text" id="pname" placeholder="Product Name">
+      <input type="number" id="pstock" placeholder="Stock">
+      <button onclick="addProduct()">Add</button>
+
+      <table>
+        <div style="display:flex; justify-content:flex-end; margin-bottom:10px;">
+  <input 
+    type="text" 
+    id="productSearch" 
+    placeholder="Search..." 
+    onkeyup="safeSearchProduct()"
+    style="width:180px; padding:6px 10px; border-radius:6px; border:1px solid #ccc;">
+</div>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Stock</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="productTable"></tbody>
+      </table>
+
+    </div>
+    
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/app.js"></script>
